@@ -6,6 +6,8 @@ All notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.15.0] - 2026-12-09
+
 ### Added
 
 - `explainer-animation`: an incident, architecture or plan explained as a film for slide decks (MP4, GIF, a clip and a still per step, flat or isometric) and as a self-contained replay page, both built from one story file with provenance on every record. Ships the build, validation, layout, render, replay and export scripts with their tests, a vendored GSAP, seven hand-adapt pattern pages, and references for the story format, the design rules, the checks and the history. Nothing invented is shown without the "Illustrative" mark, counts are computed, and the checks run in a headless browser the skill does not install.
