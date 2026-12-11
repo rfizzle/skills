@@ -68,6 +68,11 @@ Timing, flakiness, wall-clock checks, quarantine and `testing/synctest`: `determ
 
 - Seed fuzz tests with valid, empty, boundary, and previously failing inputs.
 - Assert invariants rather than duplicating implementation logic.
+- Commit the corpus under `testdata/fuzz/<FuzzName>/`: a plain `go test`
+  replays it, so every past crash is a regression test. `-fuzz` itself is
+  time-boxed (`-fuzztime`) in CI.
+- Which components need fuzzing, a replay of recorded data, a differential
+  or mutation test: `verification-layers`.
 - Use `b.Loop()` on Go 1.24+ and keep setup before the loop.
 - Use the `golang-performance` skill for statistically meaningful comparisons.
 
