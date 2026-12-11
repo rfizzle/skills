@@ -17,7 +17,7 @@ design, installed as a package (`design-system`), not built per app.
 
 | Area | Skills |
 | --- | --- |
-| Planning and process | `plan-feature`, `groom`, `flow-map`, `contract-spec`, `iterate`, `backlog-batches`, `merge-train`, `checkpoint`, `codebase-assessment`, `git-workflow`, `ci-green`, `deterministic-tests`, `release`, `deploy` |
+| Planning and process | `roadmap-criteria`, `plan-feature`, `groom`, `flow-map`, `contract-spec`, `iterate`, `backlog-batches`, `merge-train`, `agent-guardrails`, `checkpoint`, `codebase-assessment`, `git-workflow`, `ci-green`, `deterministic-tests`, `verification-layers`, `release`, `deploy` |
 | Repository and docs | `project-docs`, `go-project-layout`, `repo-tooling`, `container-image`, `service-operations`, `create-skill`, `sound-patterns` |
 | API and data | `api-topology`, `connect-rpc`, `api-contract`, `golang-database`, `go-background-jobs` |
 | Go | `go-http-server`, `go-auth`, `go-library`, `golang-testing`, `go-conformance-suite`, `golang-concurrency`, `golang-context`, `golang-error-handling`, `golang-design-patterns`, `golang-observability`, `golang-security`, `golang-performance`, `golang-troubleshooting`, `golang-spf13-cobra`, `golang-spf13-viper` |
@@ -38,7 +38,7 @@ release tag:
 
 That writes a copy of each skill under the project's `.agents/skills/`, the
 checkers under its `scripts/` (skillscheck always, docscheck with
-project-docs), and a lock file, shared.sum, beside the skills, naming the tag
+project-docs, testguard with agent-guardrails), and a lock file, shared.sum, beside the skills, naming the tag
 (or, without `-r`, this repository's HEAD commit) and a content hash per path.
 The project's Makefile gets two targets, and `ci` includes the second:
 

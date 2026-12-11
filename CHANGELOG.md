@@ -6,6 +6,21 @@ All notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `agent-guardrails`: the controls for a codebase written mostly by agents, each marked as a check, a permission, a person or only a sentence: an oracle the implementer did not write, held-out checks, protected paths, the rule that tests may not be weakened, the stop-on-a-suspect-test paragraph for agent instructions, review by risk with a cap per person, dependency approval, the sandbox, a private benchmark rerun on model or instruction changes, and named human owners. Ships `scripts/testguard/`, a stdlib-only Go check with tests that compares the working tree with the merge base and fails on a deleted test file, a removed test, a new skip or focus marker, fewer assertions, a lowered floor or raised ceiling, and any change to a protected path; its configuration is read from the merge base and approval comes only from outside the change. `scripts/sync` vendors it to a project's `scripts/testguard/` with the skill, hashed in the lock file.
+- `roadmap-criteria`: a roadmap worked back from an end goal as features and closing criteria: the four tests a criterion passes (checkable, fails on an empty project, has its number, names its evidence) with rewritten examples, prototypes with a numeric pass line and a fallback stated before the run, the order of work (prototypes and a minimal gate before heavy infrastructure), a stable point with the threat model before design acceptance and a continue, narrow or stop decision, and production criteria met one capability at a time.
+- `verification-layers`: the evidence beyond unit tests, as a table of what each layer catches, the rule that keeps it honest and when to add it: replay of recorded real data, differential, property, fuzzing, mutation, fault injection, runtime invariants, compatibility, performance regression, soak, shadow comparison and staged rollout; with the rules across layers (a skip fails in CI, fallbacks off in tests, fixtures with provenance, visible retries).
+
+### Changed
+
+- `codebase-assessment`: a skills lens with a fixed report (`references/skills-conformance.md`): the repository's current state, then for every shared skill, listed from the source at run time, whether it applies and where the repository conforms, has a gap or deviates, with evidence; the skills that do not apply and why; and what is lacking, in order. Assess-only.
+- `backlog-batches`: the prompt addendum gains TESTS AND PROTECTED PATHS, which carries the stop-on-a-suspect-test paragraph of `agent-guardrails`.
+- `repo-tooling`: the recommended gates gain the weakened-test check; the weekly bump workflow stages `scripts/testguard` when present.
+- `golang-testing`: the fuzz corpus is committed and replayed by the plain test run, with `-fuzz` time-boxed in CI; points at `verification-layers`.
+- `plan-feature`: the description sends a multi-stage roadmap to `roadmap-criteria`.
+- `project-docs`: `docs/roadmap.md` joins the document set for the end goal and each stage's closing criteria; tasks, dates and work-item ids stay in the tracker.
+
 ## [0.15.0] - 2026-12-09
 
 ### Added
