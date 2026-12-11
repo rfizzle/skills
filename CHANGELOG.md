@@ -6,6 +6,8 @@ All notable changes to this repository. The format follows
 
 ## [Unreleased]
 
+## [0.16.0] - 2026-12-11
+
 ### Added
 
 - `agent-guardrails`: the controls for a codebase written mostly by agents, each marked as a check, a permission, a person or only a sentence: an oracle the implementer did not write, held-out checks, protected paths, the rule that tests may not be weakened, the stop-on-a-suspect-test paragraph for agent instructions, review by risk with a cap per person, dependency approval, the sandbox, a private benchmark rerun on model or instruction changes, and named human owners. Ships `scripts/testguard/`, a stdlib-only Go check with tests that compares the working tree with the merge base and fails on a deleted test file, a removed test, a new skip or focus marker, fewer assertions, a lowered floor or raised ceiling, and any change to a protected path; its configuration is read from the merge base and approval comes only from outside the change. `scripts/sync` vendors it to a project's `scripts/testguard/` with the skill, hashed in the lock file.
