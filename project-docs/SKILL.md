@@ -29,6 +29,7 @@ per fact; everything else links.**
 | a code comment | the next editor of the line | Why is this line like this? | as long as the reason |
 | `docs/README.md` | anyone opening `docs/` | What answers what? | a table |
 | `docs/product.md`, `docs/architecture.md` | a person judging a change | What is it for; what are the big shapes and why? | pages |
+| `docs/roadmap.md` | a person asking "are we done?" | What is the end goal, and what closes each stage? | features and criteria only |
 | `docs/flows/` | a person changing a hand-off | How does work cross modules; what if a step fails? | one per flow |
 | UX notes beside the view or in `docs/` | a person judging the UI | What does the user see and do? | until a story shows it |
 | `docs/decisions/` | a person about to re-litigate | What was decided, when, why? | one record per decision |
@@ -75,7 +76,8 @@ duplicate is the drift.
 | a rule the model follows at runtime | the tool's schema, description or prompt | the reason lives in `docs/` |
 | an operational response | `docs/runbooks/<alert>.md` | |
 | anything time-bound | `docs/research/<date>-<topic>.md` | never cited |
-| a plan, story, ticket or roadmap | the tracker | nothing in the repo names one |
+| a plan, story or ticket | the tracker | nothing in the repo names one |
+| the end goal and each stage's closing criteria | `docs/roadmap.md` (`roadmap-criteria`) | no tasks, dates or work-item ids in it |
 
 ## Decision records
 

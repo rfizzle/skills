@@ -30,8 +30,10 @@ judging a change, not for an agent making one.
   commit.
 - **A section nothing cites is either wrong or unnecessary.** The checker
   lists uncited headings; read that list at every audit.
-- **No symbols, no roadmaps, no open questions.** Symbols drift; roadmaps
-  and questions are planning, which lives in the tracker.
+- **No symbols, no task plans, no open questions.** Symbols drift; tasks
+  and questions are planning, which lives in the tracker. The one
+  exception is `docs/roadmap.md`: the end goal and each stage's closing
+  criteria, with no tasks, dates or work-item ids (`roadmap-criteria`).
 
 ## Flows
 
