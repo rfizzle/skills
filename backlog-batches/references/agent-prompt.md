@@ -57,6 +57,11 @@ agent definition cannot know.
   > commit or a rebase. A hook you cannot satisfy is a stop and a report.
 - **GOLDENS AND GENERATED FILES**: the project's regenerate command. Name
   every shared constant to bump and its current value.
+- **TESTS AND PROTECTED PATHS**: the stop-on-a-suspect-test paragraph of
+  `agent-guardrails`, word for word, and the project's protected paths
+  (its `testguard.conf`, if it has one). An agent that believes a test or
+  golden is wrong reports it and stops; it never edits, skips or
+  special-cases it.
 - **SIBLINGS**: who is running now, which files each owns, and which later
   item will consume what this one defines (so it leaves a named seam).
 - **COMMIT**: the project's commit rules (types, scopes, no item ids where

@@ -194,6 +194,11 @@ Adopt these where the repository can hold them; each is a target in
 - **Coverage floor** in `scripts/coverage-baseline.env`, checked by the
   coverage step of `make test`. It is raised as coverage grows; lowering it
   needs a reviewed reason.
+- **Weakened-test check** (`testguard`, shipped by `agent-guardrails`) in
+  the fast gate and in `ci`, where agents write the code: against the
+  merge base it fails on a deleted or skipped test, fewer assertions, a
+  lowered floor, a raised limit, or an edit to a protected path (the gate
+  files, thresholds, goldens) that no person approved.
 
 ## Definition of done
 

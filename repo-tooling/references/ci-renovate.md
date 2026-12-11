@@ -293,6 +293,7 @@ jobs:
           git checkout -b "skills/$latest"
           git add .agents/skills scripts/skillscheck
           [ ! -d scripts/docscheck ] || git add scripts/docscheck
+          [ ! -d scripts/testguard ] || git add scripts/testguard
           git commit -m "build(skills): vendor shared skills $latest" \
             -m "Changelog: https://github.com/<owner>/skills/blob/$latest/CHANGELOG.md"
           git push -u origin "skills/$latest"
