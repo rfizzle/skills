@@ -80,3 +80,10 @@ with a source; the judgement comes later, from the session.
   prevent or cause a failure.
 - Rules the skills state that this codebase breaks, with the cost
   observed, if any.
+
+## Skills (a repository against every shared skill)
+
+The whole procedure, the evidence per skill and the fixed report are in
+[skills-conformance.md](skills-conformance.md). The library lens asks what
+the codebase teaches the skills; this one asks what the skills ask of the
+codebase.

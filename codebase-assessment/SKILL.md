@@ -1,6 +1,6 @@
 ---
 name: codebase-assessment
-description: Use this skill when the owner asks for an assessment, analysis, audit, review or "architect discussion" of a codebase or of how it is being built - "did we miss anything", "is this over-engineered", "are these tests AI slop", "are we on par with X", "what do other projects do", "is our CI efficient", "what is inefficient", "does this teach our skills anything" - and for the periodic review inside a long unattended run ("every ten stories, check we have not deviated"). Holds the procedure: one question, a plan with the agent count shown before anything runs, evidence gathered a tier below and judged at the session's tier, named peers, ranked findings with evidence, and filing that keeps the backlog bounded. Not for reviewing one diff or one item (backlog-batches reviewer), an accessibility audit (a11y-review), aligning documents (project-docs), or checking one pattern against the standard library (sound-patterns).
+description: Use this skill when the owner asks for an assessment, analysis, audit, review or "architect discussion" of a codebase or of how it is being built - "did we miss anything", "is this over-engineered", "are these tests AI slop", "are we on par with X", "what do others do", "is our CI efficient", "what is inefficient", "does this teach our skills anything", "what state is this repo in", "what does it lack or deviate from in our skills" - and for the periodic review inside a long unattended run ("every ten stories, check we have not deviated"). Holds the procedure: one question, a plan with the agent count shown first, evidence gathered a tier below and judged at the session's tier, named peers, ranked findings with evidence, bounded filing, and the fixed report of a repository against every shared skill. Not for reviewing one diff or item (backlog-batches reviewer), an accessibility audit (a11y-review), aligning documents (project-docs), or checking one pattern against the standard library (sound-patterns).
 license: MIT
 metadata:
   author: rfizzle
@@ -35,12 +35,20 @@ Write the question in one sentence and what the answer will decide:
 | how do we compare to X | which capabilities X has, we lack, and the finish line needs | parity |
 | what is inefficient in how we work | which steps repeat, wait or get redone | process |
 | does this teach our skills anything | which observed pattern is generic and absent from the library | library |
+| what is the state of this repo; what does it lack; where does it deviate from our skills | for each shared skill that applies: conforms, gap or deviation | skills |
 
 Several lenses in one request are several questions; say so and answer
 each. The finish line is the owner's (a release, "replace product X for my
 own servers"); without one, ask before starting, because "missing" has no
 meaning without it. [references/lenses.md](references/lenses.md) lists the
 evidence each lens gathers. Read the rows for the lenses in use.
+
+The skills lens is the one with a fixed finish line (the shared skills at
+a named commit) and a fixed report:
+[references/skills-conformance.md](references/skills-conformance.md) has
+its procedure and replaces sections 3 to 5 for that question. It lists
+the skills from the source at run time, so a skill added later is covered
+without a change here.
 
 ## 2. The plan, shown before anything runs
 
